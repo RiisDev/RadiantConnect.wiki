@@ -1,0 +1,1 @@
+To view the wiki and documentation please visit [Radiant Connect Documentation](https://irisapp.ca/RadiantConnect/)
